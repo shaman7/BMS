@@ -4,7 +4,7 @@ const ASSETS_TO_CACHE = [
   './index.html',
   './bootstrap.js',
   './styles.css',
-  './app.js',
+  './app2.js',
   './cellsChart.js',
   './manifest.webmanifest',
   './favicon.svg'
