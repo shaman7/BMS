@@ -1,0 +1,15 @@
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+config.local.*
+*.pem
+*.key
+*.bak
+
+# Temporary files
+node_modules/
